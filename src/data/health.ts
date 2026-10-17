@@ -11,6 +11,7 @@ export const weightHistory: WeightEntry[] = [
   { date: "2026-07-16", weightKg: 6.8 },
   { date: "2026-08-12", weightKg: 7.1 },
   { date: "2026-09-12", weightKg: 7.1 },
+  { date: "2026-10-17", weightKg: 7.1 },
 ];
 
 export const vaccinations: Vaccination[] = [
@@ -23,9 +24,9 @@ export const vaccinations: Vaccination[] = [
   },
   {
     id: "v2",
-    name: "Recombitek (Distemper, Adenovirus, Parvovirus, Parainfluenza)",
-    dateGiven: "2026-09-02",
-    nextDue: "2027-03-02",
+    name: "Quantum Dog DA2PPVL + CV",
+    dateGiven: "2026-10-17",
+    nextDue: "2027-04-17",
     status: "up-to-date",
   },
   {
@@ -38,9 +39,9 @@ export const vaccinations: Vaccination[] = [
   {
     id: "v4",
     name: "Prazyl (Deworming)",
-    dateGiven: "2026-07-16",
-    nextDue: "2026-10-16",
-    status: "due-soon",
+    dateGiven: "2026-10-17",
+    nextDue: "2027-01-17",
+    status: "up-to-date",
   },
 ];
 
