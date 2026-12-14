@@ -12,6 +12,7 @@ export const weightHistory: WeightEntry[] = [
   { date: "2026-08-12", weightKg: 7.1 },
   { date: "2026-09-12", weightKg: 7.1 },
   { date: "2026-10-17", weightKg: 7.1 },
+  { date: "2026-12-12", weightKg: 7.5 },
 ];
 
 export const vaccinations: Vaccination[] = [
@@ -32,8 +33,8 @@ export const vaccinations: Vaccination[] = [
   {
     id: "v3",
     name: "Bravecto",
-    dateGiven: "2026-09-12",
-    nextDue: "2026-12-12",
+    dateGiven: "2026-12-12",
+    nextDue: "2027-03-12",
     status: "up-to-date",
   },
   {
@@ -41,7 +42,7 @@ export const vaccinations: Vaccination[] = [
     name: "Prazyl (Deworming)",
     dateGiven: "2026-10-17",
     nextDue: "2027-01-17",
-    status: "up-to-date",
+    status: "due-soon",
   },
 ];
 
